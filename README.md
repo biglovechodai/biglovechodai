@@ -1,3 +1,3 @@
-![@nanami_77m on twt](https://files.catbox.moe/oc91mv.jpeg)
+![ONELIFE](https://files.catbox.moe/4jaben.png)
 <p align="center">
-$\color{#2939E6}{dont~say~youve~given~up~on~reality,~samsa!}$
+$\color{#ffffff}{don't~say~youve~given~up~on~reality,~samsa!}$
